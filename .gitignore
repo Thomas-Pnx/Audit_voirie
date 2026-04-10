@@ -1,0 +1,18 @@
+# Ignorer les dossiers de données et photos
+Dossier traites/
+remise des CAI/
+Livrable_Final/
+
+# Ignorer les fichiers lourds ou de base de données
+*.xlsx
+*.gpx
+*.gpkg
+*.heic
+*.jpg
+*.png
+
+# Ignorer les fichiers système
+.DS_Store
+Thumbs.db
+__pycache__/
+
